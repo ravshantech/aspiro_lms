@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { ToastProvider } from "@/components/ToastProvider";
 import { WinterVibes } from "@/components/WinterVibes";
+import { Analytics } from "@vercel/analytics/next";
 
 export const metadata: Metadata = {
   title: "Aspiro Academy LMS",
@@ -37,6 +38,7 @@ export default function RootLayout({
       <body className="font-sans">
         <WinterVibes />
         <ToastProvider>{children}</ToastProvider>
+        <Analytics />
       </body>
     </html>
   );
