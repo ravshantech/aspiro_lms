@@ -1,0 +1,18 @@
+{
+  "name": "Aspiro Academy LMS",
+  "short_name": "Aspiro LMS",
+  "description": "Aspiro Academy o'quv markazi uchun mobilga moslashtirilgan gamifikatsiyali LMS platformasi.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/logo.jpg",
+      "sizes": "640x640",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
