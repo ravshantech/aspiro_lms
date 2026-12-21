@@ -97,10 +97,10 @@ export default function StudentHistoryPage() {
             <div className="text-[10px] font-semibold text-emerald-100 uppercase">
               {tab === "coins" ? "Jami yig'ilgan" : "Oylik davomat"}
             </div>
-            <div className="text-lg font-extrabold leading-tight tabular-nums inline-flex items-center gap-1">
+            <div className="text-lg font-extrabold leading-tight tabular-nums inline-flex items-center gap-1.5">
               {tab === "coins" ? (
                 <>
-                  +{totalEarned} <CoinIcon className="w-4 h-4" />
+                  +{totalEarned} <CoinIcon className="w-5 h-5" />
                 </>
               ) : (
                 `${attendancePct}%`
@@ -120,7 +120,7 @@ export default function StudentHistoryPage() {
               : "text-slate-600 hover:text-slate-900"
           }`}
         >
-          <CoinIcon className="w-4 h-4" />
+          <CoinIcon className="w-5 h-5" />
           Coin tarixi
         </button>
         <button
@@ -178,14 +178,14 @@ export default function StudentHistoryPage() {
                     </div>
                   </div>
                   <span
-                    className={`px-2.5 py-1 rounded-full text-xs font-extrabold shrink-0 tabular-nums inline-flex items-center gap-1 ${
+                    className={`px-2.5 py-1 rounded-full text-xs font-extrabold shrink-0 tabular-nums inline-flex items-center gap-1.5 ${
                       positive
-                        ? "bg-emerald-50 text-emerald-700"
-                        : "bg-rose-50 text-rose-700"
+                        ? "bg-emerald-950 text-emerald-300"
+                        : "bg-rose-950 text-rose-300"
                     }`}
                   >
                     {positive ? `+${log.amount}` : log.amount}{" "}
-                    <CoinIcon className="w-3.5 h-3.5" />
+                    <CoinIcon className="w-4 h-4" />
                   </span>
                 </div>
               );

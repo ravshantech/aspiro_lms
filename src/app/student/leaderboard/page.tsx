@@ -108,8 +108,8 @@ export default function StudentLeaderboardPage() {
             <span>
               <strong className="text-white">#{myRank - 1} o&apos;ringa</strong>{" "}
               chiqish uchun yana{" "}
-              <strong className="text-amber-200 inline-flex items-center gap-0.5 align-middle">
-                {gapToNext} <CoinIcon className="w-3.5 h-3.5" />
+              <strong className="text-amber-200 inline-flex items-center gap-1 align-middle">
+                {gapToNext} <CoinIcon className="w-4 h-4" />
               </strong> kerak!
             </span>
           </div>
@@ -196,8 +196,8 @@ export default function StudentLeaderboardPage() {
                       {student.full_name.split(" ")[0]}
                       {isMe ? " (Siz)" : ""}
                     </div>
-                    <div className="text-xs font-extrabold text-amber-600 inline-flex items-center gap-1 mt-0.5">
-                      <CoinIcon className="w-3.5 h-3.5" />
+                    <div className="mt-1 px-2 py-0.5 rounded-full bg-slate-900 text-amber-300 text-xs font-extrabold inline-flex items-center gap-1 shadow-xs">
+                      <CoinIcon className="w-4 h-4" />
                       {student.coin_balance}
                     </div>
                     <div
@@ -260,8 +260,8 @@ export default function StudentLeaderboardPage() {
                       </div>
                     </div>
 
-                    <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-amber-50 border border-amber-100 text-amber-700 text-xs font-extrabold shrink-0 tabular-nums">
-                      <CoinIcon className="w-4 h-4" />
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-slate-900 text-amber-300 text-xs font-extrabold shrink-0 tabular-nums shadow-xs">
+                      <CoinIcon className="w-5 h-5" />
                       {student.coin_balance}
                     </span>
                   </div>

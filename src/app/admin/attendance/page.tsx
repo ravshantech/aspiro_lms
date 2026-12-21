@@ -427,10 +427,10 @@ export default function AdminAttendancePage() {
 
                   <button
                     onClick={() => openSingleCoinModal(student)}
-                    className="p-2 rounded-xl bg-amber-50 text-amber-600 hover:bg-amber-100 transition shrink-0"
+                    className="p-2 rounded-xl bg-slate-900 hover:bg-slate-800 transition shrink-0"
                     title="Coin qo'shish"
                   >
-                    <CoinIcon className="w-4 h-4" />
+                    <CoinIcon className="w-5 h-5" />
                   </button>
                 </div>
               </div>

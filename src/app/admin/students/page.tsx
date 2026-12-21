@@ -480,8 +480,8 @@ export default function AdminStudentsPage() {
                   </div>
 
                   <div className="flex items-center justify-between sm:justify-end gap-2">
-                    <span className="px-3 py-1.5 rounded-xl bg-amber-50 text-amber-700 text-xs font-extrabold inline-flex items-center gap-1">
-                      <CoinIcon className="w-4 h-4" />
+                    <span className="px-3 py-1 rounded-xl bg-slate-900 text-amber-300 text-xs font-extrabold inline-flex items-center gap-1.5 shadow-xs">
+                      <CoinIcon className="w-5 h-5" />
                       {s.coin_balance}
                     </span>
 
@@ -494,7 +494,7 @@ export default function AdminStudentsPage() {
                         className="p-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-600 transition"
                         title="Coin qo'shish / ayirish"
                       >
-                        <CoinIcon className="w-4 h-4" />
+                        <CoinIcon className="w-5 h-5" />
                       </button>
                       <button
                         onClick={(e) => {
