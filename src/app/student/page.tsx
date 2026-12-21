@@ -222,8 +222,8 @@ export default function StudentHomePage() {
             </div>
           </div>
 
-          <div className="w-16 h-16 rounded-2xl bg-slate-950/35 backdrop-blur-md border border-amber-300/40 flex items-center justify-center shadow-lg animate-float-slow shrink-0 p-1.5">
-            <CoinIcon className="w-12 h-12 ring-2 ring-amber-300/60" />
+          <div className="flex items-center justify-center animate-float-slow shrink-0">
+            <CoinIcon className="w-16 h-16 drop-shadow-lg" />
           </div>
         </div>
 
@@ -367,7 +367,7 @@ export default function StudentHomePage() {
                 <div className="font-bold text-slate-900 text-sm truncate">
                   {nextGoalReward.title}
                 </div>
-                <span className="px-2 py-0.5 rounded-full bg-slate-900 text-amber-300 text-xs font-extrabold shrink-0 inline-flex items-center gap-1">
+                <span className="text-xs font-extrabold text-amber-600 shrink-0 inline-flex items-center gap-1">
                   {nextGoalReward.cost_coins} <CoinIcon className="w-4 h-4" />
                 </span>
               </div>
@@ -482,10 +482,8 @@ export default function StudentHomePage() {
                     </div>
                   </div>
                   <span
-                    className={`px-2.5 py-1 rounded-full text-xs font-extrabold shrink-0 inline-flex items-center gap-1.5 ${
-                      positive
-                        ? "bg-emerald-950 text-emerald-300"
-                        : "bg-rose-950 text-rose-300"
+                    className={`text-xs font-extrabold shrink-0 inline-flex items-center gap-1 ${
+                      positive ? "text-emerald-600" : "text-rose-600"
                     }`}
                   >
                     {positive ? `+${log.amount}` : log.amount}{" "}

@@ -196,7 +196,7 @@ export default function StudentLeaderboardPage() {
                       {student.full_name.split(" ")[0]}
                       {isMe ? " (Siz)" : ""}
                     </div>
-                    <div className="mt-1 px-2 py-0.5 rounded-full bg-slate-900 text-amber-300 text-xs font-extrabold inline-flex items-center gap-1 shadow-xs">
+                    <div className="mt-1 text-xs font-extrabold text-amber-600 inline-flex items-center gap-1">
                       <CoinIcon className="w-4 h-4" />
                       {student.coin_balance}
                     </div>
@@ -260,7 +260,7 @@ export default function StudentLeaderboardPage() {
                       </div>
                     </div>
 
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-xl bg-slate-900 text-amber-300 text-xs font-extrabold shrink-0 tabular-nums shadow-xs">
+                    <span className="inline-flex items-center gap-1.5 text-sm font-extrabold text-amber-600 shrink-0 tabular-nums">
                       <CoinIcon className="w-5 h-5" />
                       {student.coin_balance}
                     </span>

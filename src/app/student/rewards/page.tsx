@@ -95,8 +95,8 @@ export default function StudentRewardsPage() {
                 : "Coin yig'ing va orzuingizdagi sovg'ani qo'lga kiriting!"}
             </p>
           </div>
-          <div className="inline-flex items-center gap-2 px-4 py-2.5 rounded-2xl bg-slate-950/45 backdrop-blur-md border border-amber-300/40 text-amber-200 font-extrabold text-base shrink-0 tabular-nums shadow-md">
-            <CoinIcon className="w-6 h-6" />
+          <div className="inline-flex items-center gap-1.5 font-extrabold text-lg text-white shrink-0 tabular-nums">
+            <CoinIcon className="w-7 h-7" />
             {balance}
           </div>
         </div>
@@ -148,7 +148,7 @@ export default function StudentRewardsPage() {
                   )}
 
                   {/* Price Badge */}
-                  <span className="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-slate-900/90 backdrop-blur-sm text-amber-300 text-xs font-extrabold inline-flex items-center gap-1.5 shadow">
+                  <span className="absolute top-2 left-2 px-2 py-0.5 rounded-full bg-white/95 border border-slate-200/80 text-slate-900 text-xs font-extrabold inline-flex items-center gap-1 shadow-xs">
                     <CoinIcon className="w-4 h-4" />
                     {reward.cost_coins}
                   </span>

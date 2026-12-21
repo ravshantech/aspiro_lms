@@ -178,10 +178,8 @@ export default function StudentHistoryPage() {
                     </div>
                   </div>
                   <span
-                    className={`px-2.5 py-1 rounded-full text-xs font-extrabold shrink-0 tabular-nums inline-flex items-center gap-1.5 ${
-                      positive
-                        ? "bg-emerald-950 text-emerald-300"
-                        : "bg-rose-950 text-rose-300"
+                    className={`text-xs font-extrabold shrink-0 tabular-nums inline-flex items-center gap-1 ${
+                      positive ? "text-emerald-600" : "text-rose-600"
                     }`}
                   >
                     {positive ? `+${log.amount}` : log.amount}{" "}

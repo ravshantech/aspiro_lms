@@ -321,7 +321,7 @@ export default function AdminRewardsPage() {
                   <Gift className="w-12 h-12 text-slate-300" />
                 )}
                 <div className="absolute top-3 left-3 flex items-center gap-1.5">
-                  <span className="px-2.5 py-1 rounded-full bg-slate-900 text-amber-300 text-xs font-extrabold flex items-center gap-1.5 shadow">
+                  <span className="px-2.5 py-1 rounded-full bg-white/95 border border-slate-200/80 text-slate-900 text-xs font-extrabold flex items-center gap-1 shadow-xs">
                     <CoinIcon className="w-4 h-4" />
                     {r.cost_coins}
                   </span>
