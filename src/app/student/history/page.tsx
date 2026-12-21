@@ -19,6 +19,7 @@ import {
   formatMonthYearUz,
   getCurrentMonthYear,
 } from "@/lib/utils";
+import { CoinIcon } from "@/components/CoinIcon";
 
 export default function StudentHistoryPage() {
   const [tab, setTab] = useState<"coins" | "attendance">("coins");
@@ -96,8 +97,14 @@ export default function StudentHistoryPage() {
             <div className="text-[10px] font-semibold text-emerald-100 uppercase">
               {tab === "coins" ? "Jami yig'ilgan" : "Oylik davomat"}
             </div>
-            <div className="text-lg font-extrabold leading-tight tabular-nums">
-              {tab === "coins" ? `+${totalEarned} 🪙` : `${attendancePct}%`}
+            <div className="text-lg font-extrabold leading-tight tabular-nums inline-flex items-center gap-1">
+              {tab === "coins" ? (
+                <>
+                  +{totalEarned} <CoinIcon className="w-4 h-4" />
+                </>
+              ) : (
+                `${attendancePct}%`
+              )}
             </div>
           </div>
         </div>
@@ -113,9 +120,7 @@ export default function StudentHistoryPage() {
               : "text-slate-600 hover:text-slate-900"
           }`}
         >
-          <span className="text-base leading-none" aria-hidden="true">
-            🪙
-          </span>
+          <CoinIcon className="w-4 h-4" />
           Coin tarixi
         </button>
         <button
@@ -173,13 +178,14 @@ export default function StudentHistoryPage() {
                     </div>
                   </div>
                   <span
-                    className={`px-2.5 py-1 rounded-full text-xs font-extrabold shrink-0 tabular-nums ${
+                    className={`px-2.5 py-1 rounded-full text-xs font-extrabold shrink-0 tabular-nums inline-flex items-center gap-1 ${
                       positive
                         ? "bg-emerald-50 text-emerald-700"
                         : "bg-rose-50 text-rose-700"
                     }`}
                   >
-                    {positive ? `+${log.amount}` : log.amount} 🪙
+                    {positive ? `+${log.amount}` : log.amount}{" "}
+                    <CoinIcon className="w-3.5 h-3.5" />
                   </span>
                 </div>
               );

@@ -17,6 +17,7 @@ import type { AttendanceRecord, AttendanceStatus, Group, Profile } from "@/types
 import { formatDateUz, getInitials, getTodayISO } from "@/lib/utils";
 import { useToast } from "@/components/ToastProvider";
 import { CoinModal } from "@/components/admin/CoinModal";
+import { CoinIcon } from "@/components/CoinIcon";
 
 export default function AdminAttendancePage() {
   const { showToast } = useToast();
@@ -429,7 +430,7 @@ export default function AdminAttendancePage() {
                     className="p-2 rounded-xl bg-amber-50 text-amber-600 hover:bg-amber-100 transition shrink-0"
                     title="Coin qo'shish"
                   >
-                    <span className="text-base leading-none" aria-hidden="true">🪙</span>
+                    <CoinIcon className="w-4 h-4" />
                   </button>
                 </div>
               </div>
@@ -445,7 +446,7 @@ export default function AdminAttendancePage() {
             onClick={openBulkCoinModal}
             className="pointer-events-auto inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-sm shadow-xl shadow-amber-500/30 transition active:scale-95"
           >
-            <span className="text-lg leading-none" aria-hidden="true">🪙</span>
+            <CoinIcon className="w-5 h-5" />
             Coin qo&apos;shish ({selectedIds.size} ta o&apos;quvchi)
           </button>
         </div>

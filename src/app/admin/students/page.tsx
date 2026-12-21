@@ -21,6 +21,7 @@ import type { Group, Profile } from "@/types/database";
 import { formatDateUz, formatUZS, getInitials } from "@/lib/utils";
 import { useToast } from "@/components/ToastProvider";
 import { CoinModal } from "@/components/admin/CoinModal";
+import { CoinIcon } from "@/components/CoinIcon";
 
 export default function AdminStudentsPage() {
   const { showToast } = useToast();
@@ -414,7 +415,7 @@ export default function AdminStudentsPage() {
                     onClick={openBulkCoinModal}
                     className="inline-flex items-center gap-1.5 text-xs font-bold text-white bg-amber-500 hover:bg-amber-600 px-3.5 py-1.5 rounded-xl shadow-sm transition"
                   >
-                    <span className="text-sm leading-none" aria-hidden="true">🪙</span>
+                    <CoinIcon className="w-4 h-4" />
                     Coin (+/-)
                   </button>
                 )}
@@ -480,7 +481,7 @@ export default function AdminStudentsPage() {
 
                   <div className="flex items-center justify-between sm:justify-end gap-2">
                     <span className="px-3 py-1.5 rounded-xl bg-amber-50 text-amber-700 text-xs font-extrabold inline-flex items-center gap-1">
-                      <span className="text-sm leading-none" aria-hidden="true">🪙</span>
+                      <CoinIcon className="w-4 h-4" />
                       {s.coin_balance}
                     </span>
 
@@ -493,7 +494,7 @@ export default function AdminStudentsPage() {
                         className="p-2 rounded-xl bg-amber-50 hover:bg-amber-100 text-amber-600 transition"
                         title="Coin qo'shish / ayirish"
                       >
-                        <span className="text-base leading-none" aria-hidden="true">🪙</span>
+                        <CoinIcon className="w-4 h-4" />
                       </button>
                       <button
                         onClick={(e) => {
@@ -817,7 +818,7 @@ export default function AdminStudentsPage() {
             onClick={openBulkCoinModal}
             className="pointer-events-auto inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-amber-500 hover:bg-amber-600 text-white font-extrabold text-sm shadow-xl shadow-amber-500/30 transition active:scale-95"
           >
-            <span className="text-lg leading-none" aria-hidden="true">🪙</span>
+            <CoinIcon className="w-5 h-5" />
             Coin qo&apos;shish / ayirish ({selectedIds.size} ta o&apos;quvchi)
           </button>
         </div>

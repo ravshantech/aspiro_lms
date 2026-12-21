@@ -29,6 +29,7 @@ import {
   getLevelProgress,
   getStudentLevel,
 } from "@/lib/levels";
+import { CoinIcon } from "@/components/CoinIcon";
 
 export default function StudentHomePage() {
   const [profile, setProfile] = useState<Profile | null>(null);
@@ -221,10 +222,8 @@ export default function StudentHomePage() {
             </div>
           </div>
 
-          <div className="w-16 h-16 rounded-2xl bg-white/15 backdrop-blur-md border border-white/25 flex items-center justify-center shadow-inner animate-float-slow shrink-0">
-            <span className="text-4xl leading-none" aria-hidden="true">
-              🪙
-            </span>
+          <div className="w-16 h-16 rounded-2xl bg-white/15 backdrop-blur-md border border-white/25 flex items-center justify-center shadow-inner animate-float-slow shrink-0 p-2">
+            <CoinIcon className="w-11 h-11 drop-shadow-md" />
           </div>
         </div>
 
@@ -234,8 +233,8 @@ export default function StudentHomePage() {
             {level.nextName ? (
               <>
                 <span>Keyingi daraja: {level.nextName}</span>
-                <span className="font-bold text-amber-200">
-                  yana {coinsToNextLevel} 🪙
+                <span className="font-bold text-amber-200 inline-flex items-center gap-1">
+                  yana {coinsToNextLevel} <CoinIcon className="w-3.5 h-3.5" />
                 </span>
               </>
             ) : (
@@ -368,8 +367,8 @@ export default function StudentHomePage() {
                 <div className="font-bold text-slate-900 text-sm truncate">
                   {nextGoalReward.title}
                 </div>
-                <span className="text-xs font-extrabold text-amber-600 shrink-0">
-                  {nextGoalReward.cost_coins} 🪙
+                <span className="text-xs font-extrabold text-amber-600 shrink-0 inline-flex items-center gap-1">
+                  {nextGoalReward.cost_coins} <CoinIcon className="w-3.5 h-3.5" />
                 </span>
               </div>
 
@@ -404,8 +403,8 @@ export default function StudentHomePage() {
                 ) : (
                   <span className="text-slate-500">
                     Yana{" "}
-                    <strong className="text-indigo-600">
-                      {nextGoalReward.cost_coins - balance} 🪙
+                    <strong className="text-indigo-600 inline-flex items-center gap-0.5 align-middle">
+                      {nextGoalReward.cost_coins - balance} <CoinIcon className="w-3.5 h-3.5" />
                     </strong>{" "}
                     qoldi — davom eting!
                   </span>
@@ -483,13 +482,14 @@ export default function StudentHomePage() {
                     </div>
                   </div>
                   <span
-                    className={`px-2.5 py-1 rounded-full text-xs font-extrabold shrink-0 ${
+                    className={`px-2.5 py-1 rounded-full text-xs font-extrabold shrink-0 inline-flex items-center gap-1 ${
                       positive
                         ? "bg-emerald-50 text-emerald-700"
                         : "bg-rose-50 text-rose-700"
                     }`}
                   >
-                    {positive ? `+${log.amount}` : log.amount} 🪙
+                    {positive ? `+${log.amount}` : log.amount}{" "}
+                    <CoinIcon className="w-3.5 h-3.5" />
                   </span>
                 </div>
               );

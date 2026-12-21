@@ -13,6 +13,7 @@ import { createClient } from "@/lib/supabase/client";
 import type { CoinReason } from "@/types/database";
 import { formatDateUz, getTodayISO } from "@/lib/utils";
 import { useToast } from "@/components/ToastProvider";
+import { CoinIcon } from "@/components/CoinIcon";
 
 interface SelectedStudent {
   id: string;
@@ -176,7 +177,7 @@ export function CoinModal({
         >
           <div>
             <div className="flex items-center gap-2 font-bold text-base">
-              <span className="text-lg leading-none" aria-hidden="true">🪙</span>
+              <CoinIcon className="w-5 h-5" />
               {operation === "remove" ? "Coin ayirish" : "Coin qo'shish"}
             </div>
             <div className="text-xs text-white/80 mt-0.5">

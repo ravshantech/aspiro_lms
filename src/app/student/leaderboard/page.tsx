@@ -5,6 +5,7 @@ import { Crown, Loader2, Users, Globe, Zap, Trophy } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 import type { Group, LeaderboardEntry } from "@/types/database";
 import { getInitials } from "@/lib/utils";
+import { CoinIcon } from "@/components/CoinIcon";
 
 export default function StudentLeaderboardPage() {
   const [tab, setTab] = useState<"group" | "all">("group");
@@ -107,7 +108,9 @@ export default function StudentLeaderboardPage() {
             <span>
               <strong className="text-white">#{myRank - 1} o&apos;ringa</strong>{" "}
               chiqish uchun yana{" "}
-              <strong className="text-amber-200">{gapToNext} 🪙</strong> kerak!
+              <strong className="text-amber-200 inline-flex items-center gap-0.5 align-middle">
+                {gapToNext} <CoinIcon className="w-3.5 h-3.5" />
+              </strong> kerak!
             </span>
           </div>
         ) : null}
@@ -193,10 +196,8 @@ export default function StudentLeaderboardPage() {
                       {student.full_name.split(" ")[0]}
                       {isMe ? " (Siz)" : ""}
                     </div>
-                    <div className="text-xs font-extrabold text-amber-600 inline-flex items-center gap-0.5 mt-0.5">
-                      <span className="text-xs leading-none" aria-hidden="true">
-                        🪙
-                      </span>
+                    <div className="text-xs font-extrabold text-amber-600 inline-flex items-center gap-1 mt-0.5">
+                      <CoinIcon className="w-3.5 h-3.5" />
                       {student.coin_balance}
                     </div>
                     <div
@@ -260,9 +261,7 @@ export default function StudentLeaderboardPage() {
                     </div>
 
                     <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-xl bg-amber-50 border border-amber-100 text-amber-700 text-xs font-extrabold shrink-0 tabular-nums">
-                      <span className="text-sm leading-none" aria-hidden="true">
-                        🪙
-                      </span>
+                      <CoinIcon className="w-4 h-4" />
                       {student.coin_balance}
                     </span>
                   </div>

@@ -4,6 +4,7 @@ import React, { useEffect, useState } from "react";
 import { Gift, CheckCircle2, Loader2, Sparkles } from "lucide-react";
 import { createClient } from "@/lib/supabase/client";
 import type { Reward } from "@/types/database";
+import { CoinIcon } from "@/components/CoinIcon";
 
 export default function StudentRewardsPage() {
   const [rewards, setRewards] = useState<Reward[]>([]);
@@ -95,9 +96,7 @@ export default function StudentRewardsPage() {
             </p>
           </div>
           <div className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-2xl bg-white/20 backdrop-blur-md border border-white/25 font-extrabold text-base shrink-0 tabular-nums">
-            <span className="text-lg leading-none" aria-hidden="true">
-              🪙
-            </span>
+            <CoinIcon className="w-5 h-5" />
             {balance}
           </div>
         </div>
@@ -150,9 +149,7 @@ export default function StudentRewardsPage() {
 
                   {/* Price Badge */}
                   <span className="absolute top-2 left-2 px-2.5 py-1 rounded-full bg-slate-900/80 backdrop-blur-sm text-amber-300 text-[11px] font-extrabold inline-flex items-center gap-1 shadow">
-                    <span className="text-xs leading-none" aria-hidden="true">
-                      🪙
-                    </span>
+                    <CoinIcon className="w-3.5 h-3.5" />
                     {reward.cost_coins}
                   </span>
 
@@ -207,8 +204,8 @@ export default function StudentRewardsPage() {
                       ) : (
                         <span className="text-[11px] font-semibold text-slate-500">
                           Yana{" "}
-                          <strong className="text-indigo-700">
-                            {remaining} 🪙
+                          <strong className="text-indigo-700 inline-flex items-center gap-0.5 align-middle">
+                            {remaining} <CoinIcon className="w-3.5 h-3.5" />
                           </strong>{" "}
                           kerak
                         </span>

@@ -20,6 +20,7 @@ import { getStaffScope } from "@/lib/supabase/staff-scope";
 import type { Profile, Reward, RewardRedemption } from "@/types/database";
 import { formatDateTimeUz } from "@/lib/utils";
 import { useToast } from "@/components/ToastProvider";
+import { CoinIcon } from "@/components/CoinIcon";
 
 export default function AdminRewardsPage() {
   const { showToast } = useToast();
@@ -321,7 +322,7 @@ export default function AdminRewardsPage() {
                 )}
                 <div className="absolute top-3 left-3 flex items-center gap-1.5">
                   <span className="px-2.5 py-1 rounded-full bg-amber-500 text-white text-xs font-extrabold flex items-center gap-1 shadow">
-                    <span className="text-sm leading-none" aria-hidden="true">🪙</span>
+                    <CoinIcon className="w-4 h-4" />
                     {r.cost_coins}
                   </span>
                   {!r.is_active && (
